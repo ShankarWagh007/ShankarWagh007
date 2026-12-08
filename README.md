@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @ShankarWagh007
+- 👋 Hi, I’m @ShankarWagh
 - 👀 I’m interested in ...
 - 🌱 I’m currently learning ...
 - 💞️ I’m looking to collaborate on ...
@@ -7,6 +7,6 @@
 - ⚡ Fun fact: ...
 
 <!---
-ShankarWagh007/ShankarWagh007 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ShankarWagh/ShankarWagh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
